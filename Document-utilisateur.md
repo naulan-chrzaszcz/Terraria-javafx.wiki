@@ -63,6 +63,7 @@ Une fois le bloc cassé, l'arbre donnera 1 de [`tronc de bois`]() et 3 de [`bât
 
 
 ## ![torch](https://user-images.githubusercontent.com/67024770/174472267-6fca615b-527b-4d95-9e24-c958d34a3747.png) Le bloc de `torche`
+![torcchexemple](https://user-images.githubusercontent.com/67024770/174478016-c2010578-5cbc-4fbe-89ec-e3ae59864c27.gif)
 ### Détails
 Le bloc de `torche`, pouvant êtres fabriquer, casser et placer, il permet au joueur d'éclairer les environs dans des endroits sombre comme les mines ou bien quand il fait nuit.
 
