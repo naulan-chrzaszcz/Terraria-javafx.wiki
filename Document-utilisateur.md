@@ -67,10 +67,10 @@ Une fois le bloc cassé, la roche donnera:
 Le bloc de `tronc d'arbre`, pouvant êtres casser, il permet au joueur de faire des [`crafts`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-crafts) grâce au drop du bloc.
 
 ### Durabilités
-Qu'importe votre outils en main, le bloc de [`tronc d'arbre`]() sera cassé au bout de 4 clics
+Qu'importe votre outils en main, le bloc de `tronc d'arbre` sera cassé au bout de 4 clics
 
 ### Drops
-Une fois le bloc cassé, l'arbre donnera 1 de [`tronc de bois`]() et 3 de [`bâtons`]()
+Une fois le bloc cassé, l'arbre donnera 1 ![wood](https://user-images.githubusercontent.com/67024770/174482801-69f209f2-d5dc-4ae3-b2c1-82e3c50e395a.png) [`tronc de bois`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items) et 3 ![stick](https://user-images.githubusercontent.com/67024770/174482783-b0d548e1-0c7b-4c2f-bab4-554dd6d1664b.png) [`bâtons`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)
 
 
 ## ![torch](https://user-images.githubusercontent.com/67024770/174472267-6fca615b-527b-4d95-9e24-c958d34a3747.png) Le bloc de `torche`
