@@ -21,12 +21,19 @@ L'objectif de ce jeu est de survivre un an sans se faire tué par les slimes.
 - Les touches `CTRL` + `MAJ` + `P`: Permet d'apparaitre un slime sur le terrain
 
 ### Les blocs
-#### Le bloc de terre
+
+#### Le bloc de `terre`
+##### Détails:
+Le bloc de `terre`, pouvant êtres casser et êtres placer, il permet au joueur de faire des murs de `terre`, faire des tours de `terre` pour monter voir les autres île flottante.
+
 ##### Images:
-- ![dirt-top](https://user-images.githubusercontent.com/67024770/174469900-55a1fa1d-a7d6-4b51-9e89-8d2ab1e24b68.png) 
-- ![floor-left](https://user-images.githubusercontent.com/67024770/174469909-8b964303-bb0b-4400-8fb9-a0e1d9a43bae.png) 
-- ![floor-right](https://user-images.githubusercontent.com/67024770/174469914-b1b5d6e5-7ef5-412b-8993-aa40dcacd179.png) 
-- ![floor-top](https://user-images.githubusercontent.com/67024770/174469919-a94e7a8d-19c8-4bc2-b2b0-cd34982bcaf3.png) 
+![dirt-top](https://user-images.githubusercontent.com/67024770/174469900-55a1fa1d-a7d6-4b51-9e89-8d2ab1e24b68.png) ![floor-left](https://user-images.githubusercontent.com/67024770/174469909-8b964303-bb0b-4400-8fb9-a0e1d9a43bae.png) ![floor-right](https://user-images.githubusercontent.com/67024770/174469914-b1b5d6e5-7ef5-412b-8993-aa40dcacd179.png) ![floor-top](https://user-images.githubusercontent.com/67024770/174469919-a94e7a8d-19c8-4bc2-b2b0-cd34982bcaf3.png) 
+
 ##### Durabilités:
 Qu'importe votre outils en main, le bloc de terre se cassera au bout de trois clic 
+
+
+#### Le bloc de `roche`
+##### Détails:
+Le bloc de `roche`, pouvant êtres casser uniquement avec une [pioche]() et placer, il permet au joueur de faire des crafts grâce au drop du bloc mais aussi comme la `[terre]()`, il permet de faire des murs et de faire des tours de `pierre` pour visité les autres île flottante.
 
