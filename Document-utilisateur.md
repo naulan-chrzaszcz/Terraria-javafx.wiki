@@ -146,10 +146,10 @@ _(Je vais juste lister brutalement les items qu'on peut avoir dans le jeu et ceu
 - ![coal](https://user-images.githubusercontent.com/67024770/174481439-6e1ec202-424e-4052-a374-fe2d7124ca5f.png) `Charbon`
 - ![fiber](https://user-images.githubusercontent.com/67024770/174481440-e8807ea1-3820-48df-8ff0-b4049fb545cd.png) `Fibre`
 - ![iron](https://user-images.githubusercontent.com/67024770/174481443-cf4b5e8f-676c-4119-9897-6a28e39f2bf5.png) `Lingot de fer`
-- ![meat](https://user-images.githubusercontent.com/67024770/174481445-72903251-4f98-4653-bb52-87ac10575227.png) [`Viande`]()
+- ![meat](https://user-images.githubusercontent.com/67024770/174481445-72903251-4f98-4653-bb52-87ac10575227.png) [`Viande`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#la-viande)
 - ![pierre](https://user-images.githubusercontent.com/67024770/174481448-ecd0b63f-d6e0-4a89-9326-c6f4fcf35691.png) `Pierre`
 - ![stick](https://user-images.githubusercontent.com/67024770/174481460-ace9d333-f61e-4a82-9c42-ccc8f1129eb7.png) `Bâton`
-- ![vodka](https://user-images.githubusercontent.com/67024770/174481462-53f19146-a64b-4e94-98f0-bb6a75463ebc.png) [`Vodka`]()
+- ![vodka](https://user-images.githubusercontent.com/67024770/174481462-53f19146-a64b-4e94-98f0-bb6a75463ebc.png) [`Vodka`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#vodka)
 - ![wood](https://user-images.githubusercontent.com/67024770/174481466-5baa053d-f7fa-4a98-aa2e-fc065899bb56.png) `Buche` (Ou tronc d'arbre)
 ## La viande
 ### Effet
