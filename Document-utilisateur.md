@@ -115,3 +115,4 @@ Par default, les dégâts de l'épée est de 2❤, mais cette valeurs sera multi
 ![lapin-terraria](https://user-images.githubusercontent.com/67024770/174477079-83b3ba17-33c8-4cdb-96a8-072a543c8783.gif)
 ### Détails
 Les lapins apparaissent uniquement le [`jour`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-jour), ils vont sauter sur le terrain de manière aléatoire et sont assez intelligent pour ne pas tomber dans le vide, si sous ses pieds, il détecte 2 blocs de vide, il ne vas pas tenté d'y aller et va faire machine arrière en changeant sa direction. 
+Les lapins ont 3❤.
