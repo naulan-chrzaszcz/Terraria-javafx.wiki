@@ -99,7 +99,7 @@ Une fois le bloc cassé, l'haute herbe donnera 1 à 3 ![fiber](https://user-imag
 # Les outils
 ## ![pickaxe](https://user-images.githubusercontent.com/67024770/174476583-8ca6dc55-32ff-4d03-bda3-95cac7917d73.png) La pioche
 ### Détails
-La pioche permet de casser principalement la ![rock-fill](https://user-images.githubusercontent.com/67024770/174482523-f4f59e49-24d5-461e-8a07-c3400ddc289f.png) [`roche`]().
+La pioche permet de casser principalement la ![rock-fill](https://user-images.githubusercontent.com/67024770/174482523-f4f59e49-24d5-461e-8a07-c3400ddc289f.png) [`roche`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#-le-bloc-de-roche).
 
 ### Durabilités
 Par default, la pioche aura comme capacité de casser 100blocs, mais cette valeurs sera multiplier par le matériaux qui est utilisé pour la construire
