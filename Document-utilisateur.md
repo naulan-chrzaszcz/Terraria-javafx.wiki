@@ -50,7 +50,7 @@ Qu'importe votre outils en main, le bloc de `terre` sera cassé au bout de 3 cli
 
 ## ![rock-fill](https://user-images.githubusercontent.com/67024770/174470863-3fa736ae-bbae-4393-9160-fd62d699187c.png) Le bloc de `roche`
 ### Détails
-Le bloc de `roche`, pouvant êtres fabriquer, casser uniquement avec une [`pioche`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#la-pioche) et placer, il permet au joueur de faire des [`crafts`]() grâce au drop du bloc mais aussi comme la [`terre`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-bloc-de-terre), il permet de faire des murs et de faire des tours de `pierre` pour visité les autres île flottante.
+Le bloc de `roche`, pouvant êtres fabriquer, casser uniquement avec une [`pioche`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#la-pioche) et placer, il permet au joueur de faire des [`crafts`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-crafts) grâce au drop du bloc mais aussi comme la [`terre`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-bloc-de-terre), il permet de faire des murs et de faire des tours de `pierre` pour visité les autres île flottante.
 
 ### Durabilités
 Si l'objet à la main du joueur n'est pas une pioche, alors la durabilité sera infinie car on lui inflige aucun dégâts, sinon une fois la pioche en main, le bloc sera cassé au bout de 5 clics
@@ -64,7 +64,7 @@ Une fois le bloc cassé, la roche donnera:
 
 ## ![tree-sheet](https://user-images.githubusercontent.com/67024770/174471690-340c92f4-75a8-4db5-ad7a-43e9e957520d.png) Le bloc de `tronc d'arbre`
 ### Détails
-Le bloc de `tronc d'arbre`, pouvant êtres casser, il permet au joueur de faire des [`crafts`]() grâce au drop du bloc.
+Le bloc de `tronc d'arbre`, pouvant êtres casser, il permet au joueur de faire des [`crafts`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-crafts) grâce au drop du bloc.
 
 ### Durabilités
 Qu'importe votre outils en main, le bloc de [`tronc d'arbre`]() sera cassé au bout de 4 clics
