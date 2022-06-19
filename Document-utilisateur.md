@@ -40,7 +40,7 @@ Le joueur une fois que la touche pour faire l'action du `saut` est enclenché, l
 - Les [`slimes`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-slime) apparaissent.
 
 # Les jours qui passent
-- Les arbres apparaissent une fois un jour passé.
+- Les `arbres` apparaissent une fois un jour passé.
 
 # Les blocs
 ## ![dirt-top](https://user-images.githubusercontent.com/67024770/174469900-55a1fa1d-a7d6-4b51-9e89-8d2ab1e24b68.png) ![floor-left](https://user-images.githubusercontent.com/67024770/174469909-8b964303-bb0b-4400-8fb9-a0e1d9a43bae.png) ![floor-right](https://user-images.githubusercontent.com/67024770/174469914-b1b5d6e5-7ef5-412b-8993-aa40dcacd179.png) ![floor-top](https://user-images.githubusercontent.com/67024770/174469919-a94e7a8d-19c8-4bc2-b2b0-cd34982bcaf3.png) Le bloc de `terre`
