@@ -150,7 +150,7 @@ Les slimes possède 3❤.
 ### Dégâts
 Ils infligent 1❤ au joueur.
 
-## Comportement 
+### Comportement 
 Ils vont sauter un fois que leurs animation de petit rebond auront fini. Ils ont attiré par le joueur donc lors de leurs apparition ils vont se dirigez vers le joueur.
 
 
