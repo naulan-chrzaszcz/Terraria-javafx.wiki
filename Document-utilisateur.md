@@ -85,7 +85,7 @@ Qu'importe votre outils en main, le bloc de `torche` sera cassé au bout d'un cl
 ## ![tall-grass](https://user-images.githubusercontent.com/67024770/174472422-1353437c-ce9d-468f-b383-f6e1d22d4c80.png) Le bloc d'`haute herbe`
 ![tallgrassgrowth](https://user-images.githubusercontent.com/67024770/174477891-bb96fef8-cf51-4019-91fa-715119f28ab3.gif)
 ### Détails
-Le bloc d'`haute herbe`, pouvant êtres reproduit, fabriquer et casser, il permet au joueur de faire des [`crafts`]() grâce au drop du bloc. Lors de leurs apparition elle produit une animation de pousse.
+Le bloc d'`haute herbe`, pouvant êtres reproduit, fabriquer et casser, il permet au joueur de faire des [`crafts`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-crafts) grâce au drop du bloc. Lors de leurs apparition elle produit une animation de pousse.
 
 ### Durabilités
 Qu'importe votre outils en main, Le bloc d'`haute herbe` sera cassé au bout 2 clics.
@@ -94,12 +94,12 @@ Qu'importe votre outils en main, Le bloc d'`haute herbe` sera cassé au bout 2 c
 Les hautes herbes se reproduit selon le tick du jeu et uniquement lorsqu'il fait jour, si une haute herbe apparait sur le terrain, il va se reproduire en fessant apparaitre une à gauche de lui et une à droite de lui.
 
 ### Drops
-Une fois le bloc cassé, l'haute herbe donnera 1 à 3 [`fibre`]()(s). 
+Une fois le bloc cassé, l'haute herbe donnera 1 à 3 ![fiber](https://user-images.githubusercontent.com/67024770/174482506-c41d0e11-8779-46a6-992d-f38cdf9cbb23.png) [`fibre`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)(s). 
 
 # Les outils
 ## ![pickaxe](https://user-images.githubusercontent.com/67024770/174476583-8ca6dc55-32ff-4d03-bda3-95cac7917d73.png) La pioche
 ### Détails
-La pioche permet de casser principalement la [`roche`]().
+La pioche permet de casser principalement la ![rock-fill](https://user-images.githubusercontent.com/67024770/174482523-f4f59e49-24d5-461e-8a07-c3400ddc289f.png) [`roche`]().
 
 ### Durabilités
 Par default, la pioche aura comme capacité de casser 100blocs, mais cette valeurs sera multiplier par le matériaux qui est utilisé pour la construire
@@ -162,7 +162,7 @@ La viande une fois manger gagnera au joueur un point de vie donc 1❤.
 Une fois la vodka bu, l'écran sera perturbé pendant 10s 
 
 # Les crafts
-## ![rock-fill](https://user-images.githubusercontent.com/67024770/174482390-1060b55a-ed25-4cbf-a0c5-70c0f7d455ab.png) [`Roche`]()
+## ![rock-fill](https://user-images.githubusercontent.com/67024770/174482390-1060b55a-ed25-4cbf-a0c5-70c0f7d455ab.png) La [`Roche`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#-le-bloc-de-roche)
 Pour construire une roche, il faudra avoir 4 ![pierre](https://user-images.githubusercontent.com/67024770/174482226-95261063-05c9-4e58-bbb7-c0d7fe699436.png) [`Pierres`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)
-## [`Torche`]()
+## La [`Torche`]()
 Pour construire une torche, il faudra avoir 1 ![coal](https://user-images.githubusercontent.com/67024770/174482277-6357029c-07b7-4ce2-99b8-f3883b5e1f20.png) [`Charbon`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items) et 1 ![wood](https://user-images.githubusercontent.com/67024770/174482309-fb8cfb59-8344-42fc-ba09-a65855af5269.png) [`Bâton`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)
