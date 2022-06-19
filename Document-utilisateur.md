@@ -141,6 +141,7 @@ Les slimes possède 3❤.
 ### Dégâts
 Ils infligent 1❤ au joueur.
 
+
 # Les items
 _(Je vais juste lister brutalement les items qu'on peut avoir dans le jeu et ceux qui sont mangeable auront leurs point dédier)_
 - ![coal](https://user-images.githubusercontent.com/67024770/174481439-6e1ec202-424e-4052-a374-fe2d7124ca5f.png) `Charbon`
@@ -151,11 +152,17 @@ _(Je vais juste lister brutalement les items qu'on peut avoir dans le jeu et ceu
 - ![stick](https://user-images.githubusercontent.com/67024770/174481460-ace9d333-f61e-4a82-9c42-ccc8f1129eb7.png) `Bâton`
 - ![vodka](https://user-images.githubusercontent.com/67024770/174481462-53f19146-a64b-4e94-98f0-bb6a75463ebc.png) [`Vodka`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#vodka)
 - ![wood](https://user-images.githubusercontent.com/67024770/174481466-5baa053d-f7fa-4a98-aa2e-fc065899bb56.png) `Buche` (Ou tronc d'arbre)
-## La viande
+## ![meat](https://user-images.githubusercontent.com/67024770/174482115-3fad1afd-805e-4046-9f9d-5f950c4f7660.png) La viande
 ### Effet
 La viande une fois manger gagnera au joueur un point de vie donc 1❤.
 
-## Vodka
+## ![vodka](https://user-images.githubusercontent.com/67024770/174482100-5e666d04-a1b2-4413-9fb8-9d40cf158b5c.png) Vodka
 ![vodka-effect](https://user-images.githubusercontent.com/67024770/174481848-6a5b1dbd-e161-4e96-b34f-38cab25b1b33.gif)
 ### Effet
 Une fois la vodka bu, l'écran sera perturbé pendant 10s 
+
+# Les crafts
+## ![rock-fill](https://user-images.githubusercontent.com/67024770/174482390-1060b55a-ed25-4cbf-a0c5-70c0f7d455ab.png) [`Roche`]()
+Pour construire une roche, il faudra avoir 4 ![pierre](https://user-images.githubusercontent.com/67024770/174482226-95261063-05c9-4e58-bbb7-c0d7fe699436.png) [`Pierres`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)
+## [`Torche`]()
+Pour construire une torche, il faudra avoir 1 ![coal](https://user-images.githubusercontent.com/67024770/174482277-6357029c-07b7-4ce2-99b8-f3883b5e1f20.png) [`Charbon`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items) et 1 ![wood](https://user-images.githubusercontent.com/67024770/174482309-fb8cfb59-8344-42fc-ba09-a65855af5269.png) [`Bâton`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)
