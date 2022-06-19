@@ -130,5 +130,11 @@ Les lapins ont 3❤.
 ## Les slimes
 ![slimeattack-terraria](https://user-images.githubusercontent.com/67024770/174477728-13e47c94-f638-4b40-b56c-bf1ca74a4c57.gif)
 ### Détails
-Les slimes apparaissent uniquement la [`nuit`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#la-nuit), ils vont sauter un fois que leurs animation de petit saut auront fini, ils ont attiré par le joueur donc lors de leurs apparition ils vont se dirigez vers le joueur. Les slimes ont 3❤.
+Les slimes apparaissent uniquement la [`nuit`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#la-nuit), ils vont sauter un fois que leurs animation de petit saut auront fini, ils ont attiré par le joueur donc lors de leurs apparition ils vont se dirigez vers le joueur.
+
+### Les points de vie
+Les slimes possède 3❤.
+
+### Dégâts
+Ils infligent 1❤ au joueur.
 
