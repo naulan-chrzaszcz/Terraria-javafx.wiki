@@ -60,9 +60,9 @@ Si l'objet à la main du joueur n'est pas une pioche, alors la durabilité sera 
 
 ### Drops
 Une fois le bloc cassé, la roche donnera:
-- 3 de [`pierres`]()
-- 1 chance/2 d'avoir du [`charbon`]()
-- 5% de chance d'avoir des [`lingots de fer`]()
+- 3 de [`pierres`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)
+- 1 chance/2 d'avoir du [`charbon`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)
+- 5% de chance d'avoir des [`lingots de fer`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)
 
 
 ## ![tree-sheet](https://user-images.githubusercontent.com/67024770/174471690-340c92f4-75a8-4db5-ad7a-43e9e957520d.png) Le bloc de `tronc d'arbre`
@@ -94,10 +94,10 @@ Le bloc d'`haute herbe`, pouvant êtres reproduit, fabriquer et casser, il perme
 Qu'importe votre outils en main, Le bloc d'`haute herbe` sera cassé au bout 2 clics.
 
 ### Reproductivité
-Les hautes herbes se reproduit selon le tick du jeu et uniquement lorsqu'il fait jour, si une haute herbe apparait sur le terrain, il va se reproduire en fessant apparaitre une à gauche de lui et une à droite de lui.
+Les `hautes herbes` se reproduit selon le tick du jeu et uniquement lorsqu'il fait jour, si une `haute herbe` apparait sur le terrain, il va se reproduire en fessant apparaitre une à gauche de lui et une à droite de lui.
 
 ### Drops
-Une fois le bloc cassé, l'haute herbe donnera 1 à 3 ![fiber](https://user-images.githubusercontent.com/67024770/174482506-c41d0e11-8779-46a6-992d-f38cdf9cbb23.png) [`fibre`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)(s). 
+Une fois le bloc cassé, l'`haute herbe` donnera 1 à 3 ![fiber](https://user-images.githubusercontent.com/67024770/174482506-c41d0e11-8779-46a6-992d-f38cdf9cbb23.png) [`fibre`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)(s). 
 
 # Les outils
 ## ![pickaxe](https://user-images.githubusercontent.com/67024770/174476583-8ca6dc55-32ff-4d03-bda3-95cac7917d73.png) La pioche
