@@ -20,7 +20,7 @@ L'objectif de ce jeu est de survivre un an sans se faire tué par les slimes.
 - Les touches `CTRL` + `MAJ` + `J`: Permet de mettre le jour dans le jeu.
 - Les touches `CTRL` + `MAJ` + `P`: Permet d'apparaitre un [`slime`]() sur le terrain
 
-# Le joueur
+# ![player_idle](https://user-images.githubusercontent.com/67024770/174480184-d2fb6c64-0eaf-4fba-a814-31a46d8dd35c.png) Le joueur
 ### Les points de vie
 Le joueur possède au lancement du jeu, 4❤.
 ### L'inventaire
@@ -28,7 +28,7 @@ Le joueur possède un inventaire et cet inventaire possède 9 cases de rangement
 ### Le saut
 Le joueur une fois que la touche pour faire l'action du `saut` est enclenché, le joueur pourra sauté de 2 blocs de hauteurs environs et de 4 blocs en largeurs environ
 
-# Cycle jour/nuit
+# ![clock](https://user-images.githubusercontent.com/67024770/174480211-98a58301-1a11-43b3-b208-df6facb0b29e.png) Cycle jour/nuit
 ![cyclejournuitterrarialike](https://user-images.githubusercontent.com/67024770/174475219-b7858f18-55f5-431f-8de8-2f6675dcccc8.gif)
 ### Le jour
 - Les lapins apparaissent.
