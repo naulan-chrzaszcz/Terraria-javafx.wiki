@@ -1,14 +1,14 @@
 # **Document utilisateur**
 ## Description du jeu
-### Son objectif:
+### Son objectif
 L'objectif de ce jeu est de survivre un an sans se faire tué par les slimes.
 ![Sans-titre](https://user-images.githubusercontent.com/67024770/174435188-c6efc181-bbe7-4a06-a7aa-8e51ee312cb3.gif)
 
 ### Les actions possible dans le jeux.
-#### Avec la souris:
+#### Avec la souris
 - Clic gauche: Attaquer / Casser des blocs.
 - Clic droit: Interagir avec l'objet dans la main ou l'objet présent à l'écran.
-#### Avec le clavier:
+#### Avec le clavier
 - La touche `Z`: Permet de faire l'action `saut` au joueur.
 - La touche `Espace`: Permet de faire l'action `saut` au joueur.
 - La touche `Q`: Permet de faire l'action `mouvement vers la gauche` au joueur.
@@ -22,80 +22,73 @@ L'objectif de ce jeu est de survivre un an sans se faire tué par les slimes.
 
 # Cycle jour/nuit
 ![cyclejournuitterrarialike](https://user-images.githubusercontent.com/67024770/174475219-b7858f18-55f5-431f-8de8-2f6675dcccc8.gif)
-### Le jour:
+### Le jour
 - Les lapins apparaissent.
 - Les hautes herbes apparaissent.
-### La nuit:
+### La nuit
 - Les slimes apparaissent.
 
 # Les jours qui passent
 - Les arbres apparaissent une fois un jour passé.
 
 # Les blocs
-## Le bloc de `terre`
-### Détails:
+## ![dirt-top](https://user-images.githubusercontent.com/67024770/174469900-55a1fa1d-a7d6-4b51-9e89-8d2ab1e24b68.png) ![floor-left](https://user-images.githubusercontent.com/67024770/174469909-8b964303-bb0b-4400-8fb9-a0e1d9a43bae.png) ![floor-right](https://user-images.githubusercontent.com/67024770/174469914-b1b5d6e5-7ef5-412b-8993-aa40dcacd179.png) ![floor-top](https://user-images.githubusercontent.com/67024770/174469919-a94e7a8d-19c8-4bc2-b2b0-cd34982bcaf3.png) Le bloc de `terre`
+### Détails
 Le bloc de `terre`, pouvant êtres casser et êtres placer, il permet au joueur de faire des murs de `terre`, faire des tours de `terre` pour monter voir les autres île flottante.
 
-### Images:
-![dirt-top](https://user-images.githubusercontent.com/67024770/174469900-55a1fa1d-a7d6-4b51-9e89-8d2ab1e24b68.png) ![floor-left](https://user-images.githubusercontent.com/67024770/174469909-8b964303-bb0b-4400-8fb9-a0e1d9a43bae.png) ![floor-right](https://user-images.githubusercontent.com/67024770/174469914-b1b5d6e5-7ef5-412b-8993-aa40dcacd179.png) ![floor-top](https://user-images.githubusercontent.com/67024770/174469919-a94e7a8d-19c8-4bc2-b2b0-cd34982bcaf3.png) 
-
-### Durabilités:
+### Durabilités
 Qu'importe votre outils en main, le bloc de `terre` sera cassé au bout de 3 clics 
 
 
-## Le bloc de `roche`
-### Détails:
+## ![rock-fill](https://user-images.githubusercontent.com/67024770/174470863-3fa736ae-bbae-4393-9160-fd62d699187c.png) Le bloc de `roche`
+### Détails
 Le bloc de `roche`, pouvant êtres fabriquer, casser uniquement avec une [pioche]() et placer, il permet au joueur de faire des [crafts]() grâce au drop du bloc mais aussi comme la [`terre`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-bloc-de-terre), il permet de faire des murs et de faire des tours de `pierre` pour visité les autres île flottante.
 
-### Images:
-![rock-fill](https://user-images.githubusercontent.com/67024770/174470863-3fa736ae-bbae-4393-9160-fd62d699187c.png)
-
-### Durabilités:
+### Durabilités
 Si l'objet à la main du joueur n'est pas une pioche, alors la durabilité sera infinie car on lui inflige aucun dégâts, sinon une fois la pioche en main, le bloc sera cassé au bout de 5 clics
 
-### Drops:
+### Drops
 Une fois le bloc cassé, la roche donnera 3 de [`pierres`]()
 
 
-## Le bloc de `tronc d'arbre`
-### Détails:
+## ![tree-sheet](https://user-images.githubusercontent.com/67024770/174471690-340c92f4-75a8-4db5-ad7a-43e9e957520d.png) Le bloc de `tronc d'arbre`
+### Détails
 Le bloc de `tronc d'arbre`, pouvant êtres casser, il permet au joueur de faire des [crafts]() grâce au drop du bloc.
 
-### Images:
-![tree-sheet](https://user-images.githubusercontent.com/67024770/174471690-340c92f4-75a8-4db5-ad7a-43e9e957520d.png)
-
-### Durabilités:
+### Durabilités
 Qu'importe votre outils en main, le bloc de [`tronc d'arbre`]() sera cassé au bout de 4 clics
 
-### Drops:
+### Drops
 Une fois le bloc cassé, l'arbre donnera 1 de [`tronc de bois`]() et 3 de [`bâtons`]()
 
 
-## Le bloc de `torche`
-### Détails:
+## ![torch](https://user-images.githubusercontent.com/67024770/174472267-6fca615b-527b-4d95-9e24-c958d34a3747.png) Le bloc de `torche`
+### Détails
 Le bloc de `torche`, pouvant êtres fabriquer, casser et placer, il permet au joueur d'éclairer les environs dans des endroits sombre comme les mines ou bien quand il fait nuit.
 
-### Images:
-![torch](https://user-images.githubusercontent.com/67024770/174472267-6fca615b-527b-4d95-9e24-c958d34a3747.png)
-
-### Durabilités:
+### Durabilités
 Qu'importe votre outils en main, le bloc de `torche` sera cassé au bout d'un clic
 
 
-## Le bloc d'`haute herbe`
-### Détails:
+## ![tall-grass](https://user-images.githubusercontent.com/67024770/174472422-1353437c-ce9d-468f-b383-f6e1d22d4c80.png) Le bloc d'`haute herbe`
+### Détails
 Le bloc d'`haute herbe`, pouvant êtres reproduit, fabriquer et casser, il permet au joueur de faire des [crafts]() grâce au drop du bloc
 
-### Images:
-![tall-grass](https://user-images.githubusercontent.com/67024770/174472422-1353437c-ce9d-468f-b383-f6e1d22d4c80.png)
-
-### Durabilités:
+### Durabilités
 Qu'importe votre outils en main, Le bloc d'`haute herbe` sera cassé au bout 2 clics.
 
-### Reproductivité:
+### Reproductivité
 Les hautes herbes se reproduit selon le tick du jeu et uniquement lorsqu'il fait jour, si une haute herbe apparait sur le terrain, il va se reproduire en fessant apparaitre une à gauche de lui et une à droite de lui.
 
-### Drops:
+### Drops
 Une fois le bloc cassé, l'haute herbe donnera 1 à 3 fibre(s). 
 
 # Les outils
+## La pioche
+### Détails
+La pioche permet de casser principalement la roche.
+### Durabilités
+Par default, la pioche aura comme capacité de casser 100blocs, mais cette valeurs sera multiplier par le matériaux qui est utilisé pour la construire
+- Une pioche en bois aura comme coefficient multiplicateur: 1.0
+- Une pioche en pierre aura comme coefficient multiplicateur: 1.5
+- Une pioche en fer aura comme coefficient multiplicateur: 2.0
