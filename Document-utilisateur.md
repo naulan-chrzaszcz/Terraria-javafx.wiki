@@ -57,6 +57,8 @@ Si l'objet à la main du joueur n'est pas une pioche, alors la durabilité sera 
 
 ### Drops
 Une fois le bloc cassé, la roche donnera 3 de [`pierres`]()
+- 1 chance/2 d'avoir du [`charbon`]()
+- 5% de chance d'avoir des [`lingots de fer`]()
 
 
 ## ![tree-sheet](https://user-images.githubusercontent.com/67024770/174471690-340c92f4-75a8-4db5-ad7a-43e9e957520d.png) Le bloc de `tronc d'arbre`
