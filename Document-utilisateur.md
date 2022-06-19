@@ -18,10 +18,20 @@ L'objectif de ce jeu est de survivre un an sans se faire tué par les slimes.
 *Les touches de tests*
 - Les touches `CTRL` + `MAJ` + `N`: Permet de mettre la nuit dans le jeu.
 - Les touches `CTRL` + `MAJ` + `J`: Permet de mettre le jour dans le jeu.
-- Les touches `CTRL` + `MAJ` + `P`: Permet d'apparaitre un slime sur le terrain
+- Les touches `CTRL` + `MAJ` + `P`: Permet d'apparaitre un [`slime`]() sur le terrain
+
+# Cycle jour/nuit
+![cyclejournuitterrarialike](https://user-images.githubusercontent.com/67024770/174475219-b7858f18-55f5-431f-8de8-2f6675dcccc8.gif)
+### Le jour:
+- Les lapins apparaissent.
+- Les hautes herbes apparaissent.
+### La nuit:
+- Les slimes apparaissent.
+
+# Les jours qui passent
+- Les arbres apparaissent une fois un jour passé.
 
 # Les blocs
-
 ## Le bloc de `terre`
 ### Détails:
 Le bloc de `terre`, pouvant êtres casser et êtres placer, il permet au joueur de faire des murs de `terre`, faire des tours de `terre` pour monter voir les autres île flottante.
@@ -87,3 +97,5 @@ Les hautes herbes se reproduit selon le tick du jeu et uniquement lorsqu'il fait
 
 ### Drops:
 Une fois le bloc cassé, l'haute herbe donnera 1 à 3 fibre(s). 
+
+# Les outils
