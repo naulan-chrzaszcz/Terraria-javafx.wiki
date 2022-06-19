@@ -1,1 +1,1 @@
-Ecrit par CHRZASZCZ Naulan avec ses fautes d'orthographe
+Agencement et écrit avec minutieux par CHRZASZCZ Naulan avec ses fautes d'orthographe
