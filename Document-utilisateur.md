@@ -21,10 +21,12 @@ L'objectif de ce jeu est de survivre un an sans se faire tué par les slimes.
 - Les touches `CTRL` + `MAJ` + `P`: Permet d'apparaitre un slime sur le terrain
 
 ### Les blocs
+#### Le bloc de terre
+##### Images:
 - ![dirt-top](https://user-images.githubusercontent.com/67024770/174469900-55a1fa1d-a7d6-4b51-9e89-8d2ab1e24b68.png) 
-![floor-left](https://user-images.githubusercontent.com/67024770/174469909-8b964303-bb0b-4400-8fb9-a0e1d9a43bae.png) 
-![floor-right](https://user-images.githubusercontent.com/67024770/174469914-b1b5d6e5-7ef5-412b-8993-aa40dcacd179.png) 
-![floor-top](https://user-images.githubusercontent.com/67024770/174469919-a94e7a8d-19c8-4bc2-b2b0-cd34982bcaf3.png) sont les blocs de type `terre`.
-
-
+- ![floor-left](https://user-images.githubusercontent.com/67024770/174469909-8b964303-bb0b-4400-8fb9-a0e1d9a43bae.png) 
+- ![floor-right](https://user-images.githubusercontent.com/67024770/174469914-b1b5d6e5-7ef5-412b-8993-aa40dcacd179.png) 
+- ![floor-top](https://user-images.githubusercontent.com/67024770/174469919-a94e7a8d-19c8-4bc2-b2b0-cd34982bcaf3.png) 
+##### Durabilités:
+Qu'importe votre outils en main, le bloc de terre se cassera au bout de trois clic 
 
