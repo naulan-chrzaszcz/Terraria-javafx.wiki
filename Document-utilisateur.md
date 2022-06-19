@@ -171,6 +171,7 @@ Pour construire une pioche, il aura plusieurs possibilité:
 - La construire en bois ![wood](https://user-images.githubusercontent.com/67024770/174482988-422151c4-6ff5-4f06-adcf-a7cb53c1b0a9.png)
 - La construire en pierre ![pierre](https://user-images.githubusercontent.com/67024770/174482994-40d1663f-4ec3-45f0-aa55-2355e406dff3.png)
 - La construire en fer ![iron](https://user-images.githubusercontent.com/67024770/174482996-b3d9fd3d-3582-4524-9933-cd73c2e5c6f9.png)
+
 Ensuite, après avoir choisi le matériaux, il vous faudra 2 ![stick](https://user-images.githubusercontent.com/67024770/174482985-8f72bfbe-5f8a-4284-93f3-e4a6bf8f8b4b.png) [`bâtons`]() et 3 de votre matériaux choisi (Rappel: ![wood](https://user-images.githubusercontent.com/67024770/174483035-d1679187-179d-4b5d-b42a-2abd7a0d0023.png), ![pierre](https://user-images.githubusercontent.com/67024770/174483041-2ea049bf-8132-430e-bdd8-f62db93697b4.png), ![iron](https://user-images.githubusercontent.com/67024770/174483046-3ced0c8a-0ffe-459b-a1ba-93a8affb754f.png)).
 
 
