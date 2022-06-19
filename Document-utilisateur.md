@@ -166,7 +166,7 @@ Une fois la vodka bu, l'écran sera perturbé pendant 10s
 Pour construire une roche, il faudra avoir 4 ![pierre](https://user-images.githubusercontent.com/67024770/174482226-95261063-05c9-4e58-bbb7-c0d7fe699436.png) [`Pierres`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)
 ## ![torch](https://user-images.githubusercontent.com/67024770/174482580-974e34a4-91b1-4177-aa8f-8fc64c85b6b0.png) La [`Torche`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#-le-bloc-de-torche)
 Pour construire une torche, il faudra avoir 1 ![coal](https://user-images.githubusercontent.com/67024770/174482277-6357029c-07b7-4ce2-99b8-f3883b5e1f20.png) [`Charbon`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items) et 1 ![wood](https://user-images.githubusercontent.com/67024770/174482309-fb8cfb59-8344-42fc-ba09-a65855af5269.png) [`Bâton`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)
-## ![pickaxe](https://user-images.githubusercontent.com/67024770/174482929-8f05f3b4-887b-469d-9a0d-72711bd9ca68.png) La [`Pioche`]
+## ![pickaxe](https://user-images.githubusercontent.com/67024770/174482929-8f05f3b4-887b-469d-9a0d-72711bd9ca68.png) La `Pioche`
 Pour construire une pioche, il aura plusieurs possibilité:
 - La construire en bois ![wood](https://user-images.githubusercontent.com/67024770/174482988-422151c4-6ff5-4f06-adcf-a7cb53c1b0a9.png)
 - La construire en pierre ![pierre](https://user-images.githubusercontent.com/67024770/174482994-40d1663f-4ec3-45f0-aa55-2355e406dff3.png)
