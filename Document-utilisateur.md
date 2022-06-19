@@ -35,7 +35,7 @@ Le joueur une fois que la touche pour faire l'action du `saut` est enclenché, l
 ![cyclejournuitterrarialike](https://user-images.githubusercontent.com/67024770/174475219-b7858f18-55f5-431f-8de8-2f6675dcccc8.gif)
 ### Le jour
 - Les [`lapins`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-lapin) apparaissent.
-- Les [`hautes herbes`]() apparaissent.
+- Les [`hautes herbes`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#-le-bloc-dhaute-herbe) apparaissent.
 ### La nuit
 - Les [`slimes`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-slime) apparaissent.
 
