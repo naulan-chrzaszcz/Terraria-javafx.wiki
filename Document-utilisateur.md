@@ -35,5 +35,5 @@ Qu'importe votre outils en main, le bloc de terre se cassera au bout de trois cl
 
 #### Le bloc de `roche`
 ##### Détails:
-Le bloc de `roche`, pouvant êtres casser uniquement avec une [pioche]() et placer, il permet au joueur de faire des crafts grâce au drop du bloc mais aussi comme la `[terre]()`, il permet de faire des murs et de faire des tours de `pierre` pour visité les autres île flottante.
+Le bloc de `roche`, pouvant êtres casser uniquement avec une [pioche]() et placer, il permet au joueur de faire des crafts grâce au drop du bloc mais aussi comme la [`terre`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-bloc-de-terre), il permet de faire des murs et de faire des tours de `pierre` pour visité les autres île flottante.
 
