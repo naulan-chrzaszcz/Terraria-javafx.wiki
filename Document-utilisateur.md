@@ -118,6 +118,8 @@ Par default, les dégâts de l'épée est de 2❤, mais cette valeurs sera multi
 ### Détails
 Les lapins apparaissent uniquement le [`jour`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-jour), ils vont sauter sur le terrain de manière aléatoire et sont assez intelligent pour ne pas tomber dans le vide, si sous ses pieds, il détecte 2 blocs de vide, il ne vas pas tenté d'y aller et va faire machine arrière en changeant sa direction. 
 Les lapins ont 3❤.
+
 ## Les slimes
 ![slimeattack-terraria](https://user-images.githubusercontent.com/67024770/174477728-13e47c94-f638-4b40-b56c-bf1ca74a4c57.gif)
 ### Détails
+Les slimes apparaissent uniquement la [`nuit`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#la-nuit), ils vont sauter un fois que leurs animation de petit saut auront fini, ils ont attiré par le joueur donc lors de leurs apparition ils vont se dirigez vers le joueur. Les slimes ont 3❤.
