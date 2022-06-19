@@ -34,10 +34,10 @@ Le joueur une fois que la touche pour faire l'action du `saut` est enclenché, l
 # ![clock](https://user-images.githubusercontent.com/67024770/174480211-98a58301-1a11-43b3-b208-df6facb0b29e.png) Cycle jour/nuit
 ![cyclejournuitterrarialike](https://user-images.githubusercontent.com/67024770/174475219-b7858f18-55f5-431f-8de8-2f6675dcccc8.gif)
 ### Le jour
-- Les [`lapins`]() apparaissent.
+- Les [`lapins`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-lapin) apparaissent.
 - Les [`hautes herbes`]() apparaissent.
 ### La nuit
-- Les [`slimes`]() apparaissent.
+- Les [`slimes`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-slime) apparaissent.
 
 # Les jours qui passent
 - Les arbres apparaissent une fois un jour passé.
