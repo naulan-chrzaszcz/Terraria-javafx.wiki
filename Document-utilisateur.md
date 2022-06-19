@@ -109,3 +109,9 @@ Par default, les dégâts de l'épée est de 2❤, mais cette valeurs sera multi
 - Une épée en bois aura comme coefficient multiplicateur: 1.0
 - Une épée en pierre aura comme coefficient multiplicateur: 1.5
 - Une épée en fer aura comme coefficient multiplicateur: 2.0
+
+# Les entités
+## Le lapin
+![lapin-terraria](https://user-images.githubusercontent.com/67024770/174477079-83b3ba17-33c8-4cdb-96a8-072a543c8783.gif)
+### Détails
+Les lapins apparaissent uniquement le [`jour`]()
