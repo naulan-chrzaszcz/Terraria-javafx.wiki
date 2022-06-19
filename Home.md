@@ -1,2 +1,3 @@
 Welcome to the SAE-Terraria-Like wiki!
-**Document utilisateur:**
+
+**Document utilisateur:** https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur
