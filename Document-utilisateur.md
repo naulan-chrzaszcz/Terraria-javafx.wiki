@@ -74,7 +74,7 @@ Qu'importe votre outils en main, le bloc de `torche` sera cassé au bout d'un cl
 ## ![tall-grass](https://user-images.githubusercontent.com/67024770/174472422-1353437c-ce9d-468f-b383-f6e1d22d4c80.png) Le bloc d'`haute herbe`
 ![tallgrassgrowth](https://user-images.githubusercontent.com/67024770/174477891-bb96fef8-cf51-4019-91fa-715119f28ab3.gif)
 ### Détails
-Le bloc d'`haute herbe`, pouvant êtres reproduit, fabriquer et casser, il permet au joueur de faire des [`crafts`]() grâce au drop du bloc
+Le bloc d'`haute herbe`, pouvant êtres reproduit, fabriquer et casser, il permet au joueur de faire des [`crafts`]() grâce au drop du bloc. Lors de leurs apparition elle produit une animation de pousse.
 
 ### Durabilités
 Qu'importe votre outils en main, Le bloc d'`haute herbe` sera cassé au bout 2 clics.
