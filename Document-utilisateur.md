@@ -20,6 +20,10 @@ L'objectif de ce jeu est de survivre un an sans se faire tué par les slimes.
 - Les touches `CTRL` + `MAJ` + `J`: Permet de mettre le jour dans le jeu.
 - Les touches `CTRL` + `MAJ` + `P`: Permet d'apparaitre un [`slime`]() sur le terrain
 
+# Le joueur
+## L'inventaire
+Le joueur possède un inventaire et cet inventaire possède 9 cases de rangement, il peut accumulé 16 blocs par case
+
 # Cycle jour/nuit
 ![cyclejournuitterrarialike](https://user-images.githubusercontent.com/67024770/174475219-b7858f18-55f5-431f-8de8-2f6675dcccc8.gif)
 ### Le jour
