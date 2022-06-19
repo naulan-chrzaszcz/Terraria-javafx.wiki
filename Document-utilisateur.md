@@ -20,20 +20,42 @@ L'objectif de ce jeu est de survivre un an sans se faire tué par les slimes.
 - Les touches `CTRL` + `MAJ` + `J`: Permet de mettre le jour dans le jeu.
 - Les touches `CTRL` + `MAJ` + `P`: Permet d'apparaitre un slime sur le terrain
 
-### Les blocs
+# Les blocs
 
-#### Le bloc de `terre`
-##### Détails:
+## Le bloc de `terre`
+### Détails:
 Le bloc de `terre`, pouvant êtres casser et êtres placer, il permet au joueur de faire des murs de `terre`, faire des tours de `terre` pour monter voir les autres île flottante.
 
-##### Images:
+### Images:
 ![dirt-top](https://user-images.githubusercontent.com/67024770/174469900-55a1fa1d-a7d6-4b51-9e89-8d2ab1e24b68.png) ![floor-left](https://user-images.githubusercontent.com/67024770/174469909-8b964303-bb0b-4400-8fb9-a0e1d9a43bae.png) ![floor-right](https://user-images.githubusercontent.com/67024770/174469914-b1b5d6e5-7ef5-412b-8993-aa40dcacd179.png) ![floor-top](https://user-images.githubusercontent.com/67024770/174469919-a94e7a8d-19c8-4bc2-b2b0-cd34982bcaf3.png) 
 
-##### Durabilités:
-Qu'importe votre outils en main, le bloc de terre se cassera au bout de trois clic 
+### Durabilités:
+Qu'importe votre outils en main, le bloc de `terre` sera cassé au bout de 3 clics 
 
 
-#### Le bloc de `roche`
-##### Détails:
-Le bloc de `roche`, pouvant êtres casser uniquement avec une [pioche]() et placer, il permet au joueur de faire des crafts grâce au drop du bloc mais aussi comme la [`terre`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-bloc-de-terre), il permet de faire des murs et de faire des tours de `pierre` pour visité les autres île flottante.
+## Le bloc de `roche`
+### Détails:
+Le bloc de `roche`, pouvant êtres casser uniquement avec une [pioche]() et placer, il permet au joueur de faire des [crafts]() grâce au drop du bloc mais aussi comme la [`terre`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-bloc-de-terre), il permet de faire des murs et de faire des tours de `pierre` pour visité les autres île flottante.
 
+### Images:
+![rock-fill](https://user-images.githubusercontent.com/67024770/174470863-3fa736ae-bbae-4393-9160-fd62d699187c.png)
+
+### Durabilités:
+Si l'objet à la main du joueur n'est pas une pioche, alors la durabilité sera infinie car on lui inflige aucun dégâts, sinon une fois la pioche en main, le bloc sera cassé au bout de 5 clics
+
+### Drops:
+Une fois le bloc cassé, la roche donnera 3 de [`pierres`]()
+
+
+## Le bloc de `tronc d'arbre`
+### Détails:
+Le bloc de `tronc d'arbre`, pouvant êtres casser, il permet au joueur de faire des [crafts]() grâce au drop du bloc.
+
+### Images:
+![tree-sheet](https://user-images.githubusercontent.com/67024770/174471690-340c92f4-75a8-4db5-ad7a-43e9e957520d.png)
+
+### Durabilités:
+Qu'importe votre outils en main, le bloc de `tronc d'arbre` sera cassé au bout de 4 clics
+
+### Drops:
+Une fois le bloc cassé, l'arbre donnera 1 de [`tronc de bois`]() et 3 de [`bâtons`]()
