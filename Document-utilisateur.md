@@ -56,7 +56,8 @@ Le bloc de `roche`, pouvant êtres fabriquer, casser uniquement avec une [`pioch
 Si l'objet à la main du joueur n'est pas une pioche, alors la durabilité sera infinie car on lui inflige aucun dégâts, sinon une fois la pioche en main, le bloc sera cassé au bout de 5 clics
 
 ### Drops
-Une fois le bloc cassé, la roche donnera 3 de [`pierres`]()
+Une fois le bloc cassé, la roche donnera:
+- 3 de [`pierres`]()
 - 1 chance/2 d'avoir du [`charbon`]()
 - 5% de chance d'avoir des [`lingots de fer`]()
 
@@ -140,3 +141,21 @@ Les slimes possède 3❤.
 ### Dégâts
 Ils infligent 1❤ au joueur.
 
+# Les items
+_(Je vais juste lister brutalement les items qu'on peut avoir dans le jeu et ceux qui sont mangeable auront leurs point dédier)_
+- ![coal](https://user-images.githubusercontent.com/67024770/174481439-6e1ec202-424e-4052-a374-fe2d7124ca5f.png) `Charbon`
+- ![fiber](https://user-images.githubusercontent.com/67024770/174481440-e8807ea1-3820-48df-8ff0-b4049fb545cd.png) `Fibre`
+- ![iron](https://user-images.githubusercontent.com/67024770/174481443-cf4b5e8f-676c-4119-9897-6a28e39f2bf5.png) `Lingot de fer`
+- ![meat](https://user-images.githubusercontent.com/67024770/174481445-72903251-4f98-4653-bb52-87ac10575227.png) [`Viande`]()
+- ![pierre](https://user-images.githubusercontent.com/67024770/174481448-ecd0b63f-d6e0-4a89-9326-c6f4fcf35691.png) `Pierre`
+- ![stick](https://user-images.githubusercontent.com/67024770/174481460-ace9d333-f61e-4a82-9c42-ccc8f1129eb7.png) `Bâton`
+- ![vodka](https://user-images.githubusercontent.com/67024770/174481462-53f19146-a64b-4e94-98f0-bb6a75463ebc.png) [`Vodka`]()
+- ![wood](https://user-images.githubusercontent.com/67024770/174481466-5baa053d-f7fa-4a98-aa2e-fc065899bb56.png) `Buche` (Ou tronc d'arbre)
+## La viande
+### Effet
+La viande une fois manger gagnera au joueur un point de vie donc 1❤.
+
+## Vodka
+![vodka-effect](https://user-images.githubusercontent.com/67024770/174481848-6a5b1dbd-e161-4e96-b34f-38cab25b1b33.gif)
+### Effet
+Une fois la vodka bu, l'écran sera perturbé pendant 10s 
