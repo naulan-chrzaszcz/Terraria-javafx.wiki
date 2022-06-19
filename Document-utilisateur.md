@@ -87,8 +87,19 @@ Une fois le bloc cassé, l'haute herbe donnera 1 à 3 fibre(s).
 ## La pioche
 ### Détails
 La pioche permet de casser principalement la roche.
+
 ### Durabilités
 Par default, la pioche aura comme capacité de casser 100blocs, mais cette valeurs sera multiplier par le matériaux qui est utilisé pour la construire
 - Une pioche en bois aura comme coefficient multiplicateur: 1.0
 - Une pioche en pierre aura comme coefficient multiplicateur: 1.5
 - Une pioche en fer aura comme coefficient multiplicateur: 2.0
+
+## L'épée
+### Détails
+L'épée permet d'augmenter les dégâts contre les animaux et  les ennemies.
+
+### Durabilités
+Par default, l'épée aura comme capacité de casser 100blocs, mais cette valeurs sera multiplier par le matériaux qui est utilisé pour la construire
+- Une épée en bois aura comme coefficient multiplicateur: 1.0
+- Une épée en pierre aura comme coefficient multiplicateur: 1.5
+- Une épée en fer aura comme coefficient multiplicateur: 2.0
