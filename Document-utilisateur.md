@@ -35,7 +35,7 @@ Qu'importe votre outils en main, le bloc de `terre` sera cassé au bout de 3 cli
 
 ## Le bloc de `roche`
 ### Détails:
-Le bloc de `roche`, pouvant êtres casser uniquement avec une [pioche]() et placer, il permet au joueur de faire des [crafts]() grâce au drop du bloc mais aussi comme la [`terre`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-bloc-de-terre), il permet de faire des murs et de faire des tours de `pierre` pour visité les autres île flottante.
+Le bloc de `roche`, pouvant êtres fabriquer, casser uniquement avec une [pioche]() et placer, il permet au joueur de faire des [crafts]() grâce au drop du bloc mais aussi comme la [`terre`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#le-bloc-de-terre), il permet de faire des murs et de faire des tours de `pierre` pour visité les autres île flottante.
 
 ### Images:
 ![rock-fill](https://user-images.githubusercontent.com/67024770/174470863-3fa736ae-bbae-4393-9160-fd62d699187c.png)
@@ -55,7 +55,35 @@ Le bloc de `tronc d'arbre`, pouvant êtres casser, il permet au joueur de faire 
 ![tree-sheet](https://user-images.githubusercontent.com/67024770/174471690-340c92f4-75a8-4db5-ad7a-43e9e957520d.png)
 
 ### Durabilités:
-Qu'importe votre outils en main, le bloc de `tronc d'arbre` sera cassé au bout de 4 clics
+Qu'importe votre outils en main, le bloc de [`tronc d'arbre`]() sera cassé au bout de 4 clics
 
 ### Drops:
 Une fois le bloc cassé, l'arbre donnera 1 de [`tronc de bois`]() et 3 de [`bâtons`]()
+
+
+## Le bloc de `torche`
+### Détails:
+Le bloc de `torche`, pouvant êtres fabriquer, casser et placer, il permet au joueur d'éclairer les environs dans des endroits sombre comme les mines ou bien quand il fait nuit.
+
+### Images:
+![torch](https://user-images.githubusercontent.com/67024770/174472267-6fca615b-527b-4d95-9e24-c958d34a3747.png)
+
+### Durabilités:
+Qu'importe votre outils en main, le bloc de `torche` sera cassé au bout d'un clic
+
+
+## Le bloc d'`haute herbe`
+### Détails:
+Le bloc d'`haute herbe`, pouvant êtres reproduit, fabriquer et casser, il permet au joueur de faire des [crafts]() grâce au drop du bloc
+
+### Images:
+![tall-grass](https://user-images.githubusercontent.com/67024770/174472422-1353437c-ce9d-468f-b383-f6e1d22d4c80.png)
+
+### Durabilités:
+Qu'importe votre outils en main, Le bloc d'`haute herbe` sera cassé au bout 2 clics.
+
+### Reproductivité:
+Les hautes herbes se reproduit selon le tick du jeu et uniquement lorsqu'il fait jour, si une haute herbe apparait sur le terrain, il va se reproduire en fessant apparaitre une à gauche de lui et une à droite de lui.
+
+### Drops:
+Une fois le bloc cassé, l'haute herbe donnera 1 à 3 fibre(s). 
