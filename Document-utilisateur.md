@@ -103,3 +103,9 @@ Par default, l'épée aura comme capacité de casser 100blocs, mais cette valeur
 - Une épée en bois aura comme coefficient multiplicateur: 1.0
 - Une épée en pierre aura comme coefficient multiplicateur: 1.5
 - Une épée en fer aura comme coefficient multiplicateur: 2.0
+
+### Dégâts
+Par default, les dégâts de l'épée est de 2❤, mais cette valeurs sera multiplier par le matériaux qui est utilisé pour la construire
+- Une épée en bois aura comme coefficient multiplicateur: 1.0
+- Une épée en pierre aura comme coefficient multiplicateur: 1.5
+- Une épée en fer aura comme coefficient multiplicateur: 2.0
