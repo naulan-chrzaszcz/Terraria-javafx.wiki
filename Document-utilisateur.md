@@ -84,7 +84,7 @@ Les hautes herbes se reproduit selon le tick du jeu et uniquement lorsqu'il fait
 Une fois le bloc cassé, l'haute herbe donnera 1 à 3 fibre(s). 
 
 # Les outils
-## La pioche
+## ![pickaxe](https://user-images.githubusercontent.com/67024770/174476583-8ca6dc55-32ff-4d03-bda3-95cac7917d73.png) La pioche
 ### Détails
 La pioche permet de casser principalement la roche.
 
@@ -94,7 +94,7 @@ Par default, la pioche aura comme capacité de casser 100blocs, mais cette valeu
 - Une pioche en pierre aura comme coefficient multiplicateur: 1.5
 - Une pioche en fer aura comme coefficient multiplicateur: 2.0
 
-## L'épée
+## ![sword](https://user-images.githubusercontent.com/67024770/174476587-cab08540-4202-47a1-a7e1-fa763de97ac8.png) L'épée
 ### Détails
 L'épée permet d'augmenter les dégâts contre les animaux et  les ennemies.
 
