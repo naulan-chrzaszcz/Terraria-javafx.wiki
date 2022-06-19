@@ -164,5 +164,5 @@ Une fois la vodka bu, l'écran sera perturbé pendant 10s
 # Les crafts
 ## ![rock-fill](https://user-images.githubusercontent.com/67024770/174482390-1060b55a-ed25-4cbf-a0c5-70c0f7d455ab.png) La [`Roche`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#-le-bloc-de-roche)
 Pour construire une roche, il faudra avoir 4 ![pierre](https://user-images.githubusercontent.com/67024770/174482226-95261063-05c9-4e58-bbb7-c0d7fe699436.png) [`Pierres`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)
-## La [`Torche`]()
+## ![torch](https://user-images.githubusercontent.com/67024770/174482580-974e34a4-91b1-4177-aa8f-8fc64c85b6b0.png) La [`Torche`]()
 Pour construire une torche, il faudra avoir 1 ![coal](https://user-images.githubusercontent.com/67024770/174482277-6357029c-07b7-4ce2-99b8-f3883b5e1f20.png) [`Charbon`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items) et 1 ![wood](https://user-images.githubusercontent.com/67024770/174482309-fb8cfb59-8344-42fc-ba09-a65855af5269.png) [`Bâton`](https://github.com/NaulaN/SAE-Terraria-Like/wiki/Document-utilisateur#les-items)
