@@ -8,12 +8,15 @@ L'objectif de ce jeu est de survivre un an sans se faire tué par les slimes.
 #### Avec la souris
 - Clic gauche: Attaquer / Casser des blocs.
 - Clic droit: Interagir avec l'objet dans la main ou l'objet présent à l'écran.
+- Molette haut: Change de case de l'inventaire vers la gauche.
+- Molette bas: Change de case de l'inventaire vers la droite.
 #### Avec le clavier
 - La touche `Z`: Permet de faire l'action `saut` au joueur.
 - La touche `Espace`: Permet de faire l'action `saut` au joueur.
 - La touche `Q`: Permet de faire l'action `mouvement vers la gauche` au joueur.
 - La touche `D`: Permet de faire l'action `mouvement vers la droite` au joueur.
 - La touche `M`: Permet de faire apparaitre le menu de construction.
+- Les touches 1 jusqu'à 9: Permet de se placer précisément sur une case de l'inventaire.
 
 *Les touches de tests*
 - Les touches `CTRL` + `MAJ` + `N`: Permet de mettre la nuit dans le jeu.
