@@ -72,7 +72,7 @@ Qu'importe votre outils en main, le bloc de `torche` sera cassé au bout d'un cl
 
 ## ![tall-grass](https://user-images.githubusercontent.com/67024770/174472422-1353437c-ce9d-468f-b383-f6e1d22d4c80.png) Le bloc d'`haute herbe`
 ### Détails
-Le bloc d'`haute herbe`, pouvant êtres reproduit, fabriquer et casser, il permet au joueur de faire des [crafts]() grâce au drop du bloc
+Le bloc d'`haute herbe`, pouvant êtres reproduit, fabriquer et casser, il permet au joueur de faire des [`crafts`]() grâce au drop du bloc
 
 ### Durabilités
 Qu'importe votre outils en main, Le bloc d'`haute herbe` sera cassé au bout 2 clics.
@@ -81,12 +81,12 @@ Qu'importe votre outils en main, Le bloc d'`haute herbe` sera cassé au bout 2 c
 Les hautes herbes se reproduit selon le tick du jeu et uniquement lorsqu'il fait jour, si une haute herbe apparait sur le terrain, il va se reproduire en fessant apparaitre une à gauche de lui et une à droite de lui.
 
 ### Drops
-Une fois le bloc cassé, l'haute herbe donnera 1 à 3 fibre(s). 
+Une fois le bloc cassé, l'haute herbe donnera 1 à 3 [`fibre`]()(s). 
 
 # Les outils
 ## ![pickaxe](https://user-images.githubusercontent.com/67024770/174476583-8ca6dc55-32ff-4d03-bda3-95cac7917d73.png) La pioche
 ### Détails
-La pioche permet de casser principalement la roche.
+La pioche permet de casser principalement la [`roche`]().
 
 ### Durabilités
 Par default, la pioche aura comme capacité de casser 100blocs, mais cette valeurs sera multiplier par le matériaux qui est utilisé pour la construire
